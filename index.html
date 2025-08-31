@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethics Statement Appendix</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 28px;
+        }
+
+        .ethics-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .ethics-table th,
+        .ethics-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .ethics-table th {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+        }
+
+        .ethics-table tr:hover {
+            background-color: #f8f9fa;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .section-number {
+            font-weight: bold;
+            color: #2980b9;
+            margin-right: 10px;
+        }
+
+        .clickable-element {
+            cursor: pointer;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .clickable-element:hover {
+            transform: scale(1.02);
+        }
+
+        /* Image Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.8);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            max-width: 80%;
+            max-height: 80%;
+            object-fit: contain;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .close {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* Visual Effects */
+        @keyframes hueShift {
+            0% { filter: hue-rotate(0deg); }
+            25% { filter: hue-rotate(90deg); }
+            50% { filter: hue-rotate(180deg); }
+            75% { filter: hue-rotate(270deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+
+        @keyframes glowEffect {
+            0%, 100% { box-shadow: 0 0 5px rgba(52, 152, 219, 0.5); }
+            50% { box-shadow: 0 0 20px rgba(231, 76, 60, 0.8); }
+        }
+
+        .visual-effect {
+            animation: hueShift 2s ease infinite, glowEffect 2s ease infinite;
+        }
+
+        /* Contact Info Section */
+        .contact-section {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #ecf0f1;
+        }
+
+        .contact-info {
+            display: grid;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .researcher-card {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+        }
+
+        .date-completion {
+            text-align: right;
+            margin-top: 20px;
+            color: #7f8c8d;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Ethics Statement for Research Involving Human Participants</h1>
+        
+        <table class="ethics-table">
+            <thead>
+                <tr>
+                    <th>Section</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr onclick="handleClick(this)">
+                    <td><span class="section-number">1.</span>Informed Consent</td>
+                    <td>We obtain voluntary, informed consent from all research participants prior to their involvement in the study. Participants receive clear information about the purpose of the research, the procedures involved, the duration of participation, potential risks and benefits, and their right to withdraw from the study at any time without penalty. Signed consent forms are collected, ensuring that participants fully understand the scope and nature of the research.</td>
+                </tr>
+                <tr onclick="handleClick(this)">
+                    <td><span class="section-number">2.</span>Confidentiality and Anonymity</td>
+                    <td>We prioritize the confidentiality of participant data by using anonymization techniques and ensuring that personal identifiers are removed from all research outputs. All collected data are stored securely and only accessible to the research team. We take appropriate measures to prevent unauthorized access, ensuring that participant identities and sensitive information remain protected throughout the study.</td>
+                </tr>
+                <tr onclick="handleClick(this)">
+                    <td><span class="section-number">3.</span>Voluntary Participation</td>
+                    <td>Participation in this study is entirely voluntary, and participants have the right to withdraw at any stage without prejudice or negative consequences. No form of coercion or undue influence is used to recruit participants.</td>
+                </tr>
+                <tr onclick="handleClick(this)">
+                    <td><span class="section-number">4.</span>Risk Management</td>
+                    <td>We assess and minimize any potential risks to participants, including emotional, psychological, or physical risks. Should any discomfort or harm arise, immediate steps are taken to mitigate these effects. Participants are provided with relevant support or referrals to professional services if needed.</td>
+                </tr>
+                <tr onclick="handleClick(this)">
+                    <td><span class="section-number">5.</span>Benefits to Participants and Society</td>
+                    <td>We ensure that any potential benefits to participants, either direct or indirect, are clearly communicated. Furthermore, this study aims to contribute to societal knowledge in (insert relevant area or discipline), potentially benefiting the broader community.</td>
+                </tr>
+                <tr onclick="handleClick(this)">
+                    <td><span class="section-number">6.</span>Data Protection and Security</td>
+                    <td>All collected data are stored securely and handled according to the Data Privacy Act of 2012. Digital data are password-protected, and hard copies are kept in a locked cabinet. Data are retained only as long as necessary for the research and are safely disposed of afterward, ensuring no unauthorized access or misuse.</td>
+                </tr>
+                <tr onclick="handleClick(this)">
+                    <td><span class="section-number">7.</span>Fair and Respectful Treatment of Participants</td>
+                    <td>We treat all participants with respect, ensuring fair treatment without discrimination based on gender, ethnicity, socioeconomic status, or other personal characteristics. In qualitative research, we take extra care to ensure participants feel comfortable and safe while sharing their personal experiences or opinions.</td>
+                </tr>
+                <tr onclick="handleClick(this)">
+                    <td><span class="section-number">8.</span>Ethical Review and Compliance</td>
+                    <td>While this study has not undergone formal review by an Ethics Review Committee (ERC), it was conducted in strict adherence to the ethical principles outlined in the "National Ethical Guidelines for Research Involving Human Participants" (DOST-PCHRD, 2022). To further ensure ethical conduct, we have also implemented the following measures: Instrument Validation. A professional or subject matter expert externally validated the research instrument. The instrument was assessed for its relevance, clarity, accuracy, and appropriateness in measuring the variables and articulating the study's concepts. After the external validation process, necessary revisions were made to ensure the validity and reliability of the instrument. Data Confidentiality. All technical personnel (e.g., commissioned transcriptionists, etc.) involved in the project have signed non-disclosure agreements (NDAs) to protect the privacy and confidentiality of the participants' data and prevent data misuse and unethical handling. Others: __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________ Should any ethical concerns arise, research participants are encouraged to contact the principal and/or secondary researcher(s) directly to address the issue.</td>
+                </tr>
+                <tr onclick="handleClick(this)">
+                    <td><span class="section-number">9.</span>Cultural Sensitivity</td>
+                    <td>We recognize the importance of cultural sensitivity, especially in studies involving indigenous peoples (IPs) or marginalized communities. The research team respects cultural values, practices, and norms while maintaining participants' rights and dignity.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="contact-section">
+            <h2>Contact Information</h2>
+            <p>If research participants have any questions or concerns regarding the study, they may contact:</p>
+            
+            <div class="contact-info">
+                <div class="researcher-card">
+                    <strong>Principal Researcher:</strong> ___________________________<br>
+                    <strong>Institution & Department:</strong> ___________________________<br>
+                    <strong>Contact Details:</strong> ___________________________
+                </div>
+                
+                <div class="researcher-card">
+                    <strong>Secondary Researcher(s):</strong> ___________________________<br>
+                    <strong>Institution & Department:</strong> ___________________________<br>
+                    <strong>Contact Details:</strong> ___________________________
+                </div>
+                
+                <div class="researcher-card">
+                    <strong>Secondary Researcher(s):</strong> ___________________________<br>
+                    <strong>Institution & Department:</strong> ___________________________<br>
+                    <strong>Contact Details:</strong> ___________________________
+                </div>
+            </div>
+            
+            <div class="date-completion">
+                Date of Ethics Statement Completion: ___________________________
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <script>
+        // Global variables
+        let currentSpeech = null;
+        const images = [
+            'https://picsum.photos/seed/ethics1/800/600.jpg',
+            'https://picsum.photos/seed/ethics2/800/600.jpg',
+            'https://picsum.photos/seed/ethics3/800/600.jpg',
+            'https://picsum.photos/seed/ethics4/800/600.jpg',
+            'https://picsum.photos/seed/ethics5/800/600.jpg',
+            'https://picsum.photos/seed/ethics6/800/600.jpg',
+            'https://picsum.photos/seed/ethics7/800/600.jpg',
+            'https://picsum.photos/seed/ethics8/800/600.jpg',
+            'https://picsum.photos/seed/ethics9/800/600.jpg'
+        ];
+
+        function handleClick(row) {
+            const rowIndex = row.rowIndex - 1; // Adjust for header row
+            
+            // Apply visual effects
+            applyVisualEffects(row);
+            
+            // Show image
+            showImage(rowIndex);
+            
+            // Speak text
+            speakText(row.cells[1].textContent);
+        }
+
+        function applyVisualEffects(element) {
+            element.classList.add('visual-effect');
+            
+            setTimeout(() => {
+                element.classList.remove('visual-effect');
+            }, 2000);
+        }
+
+        function showImage(index) {
+            const modal = document.getElementById('imageModal');
+            const img = document.getElementById('modalImage');
+            
+            img.src = images[index % images.length];
+            modal.style.display = 'flex';
+        }
+
+        function speakText(text) {
+            // Stop previous speech if playing
+            if (currentSpeech && currentSpeech.speaking) {
+                currentSpeech.cancel();
+            }
+            
+            // Create new speech instance
+            currentSpeech = new SpeechSynthesisUtterance(text);
+            currentSpeech.rate = 0.9;
+            currentSpeech.pitch = 1;
+            currentSpeech.volume = 1;
+            
+            // Add event listeners for continuous repetition
+            currentSpeech.onend = () => {
+                // Repeat after 2 seconds
+                setTimeout(() => {
+                    if (!document.getElementById('imageModal').style.display || 
+                        document.getElementById('imageModal').style.display === 'none') {
+                        speakText(text);
+                    }
+                }, 2000);
+            };
+            
+            // Start speaking
+            window.speechSynthesis.speak(currentSpeech);
+        }
+
+        // Close modal when clicking outside or X button
+        document.querySelector('.close').addEventListener('click', closeModal);
+        window.addEventListener('click', (event) => {
+            const modal = document.getElementById('imageModal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        });
+
+        function closeModal() {
+            document.getElementById('imageModal').style.display = 'none';
+            // Stop speech when closing modal
+            if (currentSpeech && currentSpeech.speaking) {
+                currentSpeech.cancel();
+            }
+        }
+
+        // Initialize speech synthesis
+        if ('speechSynthesis' in window) {
+            console.log('Speech Synthesis supported');
+        } else {
+            alert('Sorry, your browser does not support text-to-speech.');
+        }
+    </script>
+</body>
+</html>
